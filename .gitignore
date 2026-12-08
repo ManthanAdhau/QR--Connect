@@ -1,0 +1,28 @@
+# Java / Gradle
+**/build/
+**/.gradle/
+*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Uploaded photos
+**/uploads/
+**/uploads/photos/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
